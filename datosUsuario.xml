@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<usuarios xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+          xsi:noNamespaceSchemaLocation="esquemaUsuarios.xsd">
+
+<usuario>
+        <nombreUsuario>carmenAlhaja25</nombreUsuario>
+        <email>carmen.garcia@ejemplo.es</email>
+        <telefono>600123456</telefono>
+        <codigoPostal>41013</codigoPostal>
+        <contrasena>C@mara_2024</contrasena>
+    </usuario>
+
+    <usuario>
+        <nombreUsuario>antonioProfesor</nombreUsuario>
+        <email>antonio.luna@campuscamara.com</email>
+        <telefono>912345678</telefono>
+        <codigoPostal>28001</codigoPostal>
+        <contrasena>Seguridad.123</contrasena>
+    </usuario>
+
+    <usuario>
+        <nombreUsuario>estudianteDam</nombreUsuario>
+        <email>alumno.dam@fp-superior.org</email>
+        <telefono>722987654</telefono>
+        <codigoPostal>08005</codigoPostal>
+        <contrasena>D@m_Marzo2026</contrasena>
+    </usuario>
+    
+</usuarios>
